@@ -1,0 +1,12 @@
+# GitHub Pages builds this site with Jekyll on every push.
+title: Steven Cho
+# Publish a note dated today even when UTC is still on yesterday.
+future: true
+permalink: /docs/:title.html
+exclude:
+  - README.md
+defaults:
+  - scope:
+      type: posts
+    values:
+      layout: note

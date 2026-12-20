@@ -1,17 +1,23 @@
 # stevensjcho.github.io
 
-Hand-written HTML, served by GitHub Pages. No build step.
+Plain 90s-style HTML pages, built from Markdown by GitHub Pages (Jekyll) on every push.
 
 ## Add a note
 
-1. Copy `docs/template.html` to `docs/<name>.html` and fill it in.
-2. Add a link to it in the list on `index.html`.
-3. Commit and push.
+1. Create `_posts/YYYY-MM-DD-some-title.md`:
 
-## Preview locally
+       ---
+       title: "My new note"
+       ---
 
-Links are root-relative (`/docs/...`), so serve the folder instead of opening the files directly:
+       Text in Markdown.
 
-    python3 -m http.server 8000
+2. Commit and push. The note appears at `/docs/some-title.html` and in the list on the home page.
 
-Then open http://localhost:8000/.
+This also works from the github.com editor: Add file > Create new file.
+
+## Files
+
+- `_layouts/note.html`: the HTML skeleton around every note.
+- `index.html`: the home page; the notes list is generated.
+- `docs/template.html`: skeleton for a page written by hand in HTML, if ever wanted.

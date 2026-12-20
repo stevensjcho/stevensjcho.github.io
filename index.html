@@ -1,3 +1,5 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,19 +10,17 @@
 </head>
 <body style="max-width: 45em">
 
-<h1>Steven's Home Page</h1>
+<h1>Steven Cho</h1>
 
-<p>Welcome to my corner of the Web. I write software, and this is where
-I keep my technical notes so that I can find them again.</p>
-
+<p>I'm a DevOps Engineer.</p>
 <hr>
 
-<h2>Technical Notes</h2>
+<h2>My Notes</h2>
 
-<!-- Newest first. To add one: copy docs/template.html, then add a line here. -->
+<!-- This list fills itself in from the files in _posts/, newest first. -->
 <ul>
-<li><a href="/docs/hello-world.html">Hello, World: how this site works</a> <small>(21 Dec 2026)</small></li>
-</ul>
+{% for post in site.posts %}<li><a href="{{ post.url }}">{{ post.title | escape }}</a> <small>({{ post.date | date: "%-d %b %Y" }})</small></li>
+{% endfor %}</ul>
 
 <hr>
 
@@ -33,8 +33,8 @@ I keep my technical notes so that I can find them again.</p>
 <hr>
 
 <address>
-Last updated: 21 Dec 2026.
-This page is hand-written HTML. Best viewed in any browser.
+Last updated: {{ site.time | date: "%-d %b %Y" }}.
+This page is plain HTML. Best viewed in any browser.
 </address>
 
 </body>
