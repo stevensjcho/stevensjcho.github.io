@@ -1,7 +1,7 @@
 # GitHub Pages builds this site with Jekyll on every push.
 title: Steven Cho
-# Publish a note dated today even when UTC is still on yesterday.
-future: true
+# Dates follow this time zone, not the build server's UTC.
+timezone: Asia/Seoul
 permalink: /docs/:title.html
 exclude:
   - README.md
