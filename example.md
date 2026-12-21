@@ -1,13 +1,3 @@
----
-title: "Hello, World: how this site works"
----
-
-## The idea
-
-Notes on this site are Markdown files in a Git repository. On every push,
-GitHub Pages turns each one into a plain HTML page: no framework, no
-stylesheet, no JavaScript. The browser's own defaults do the typography, as
-they did in 1996.
 
 ## Adding a note
 
