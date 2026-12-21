@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>{{ page.title | escape }}</title>
+</head>
+<body style="max-width: 45em">
+
+<p><a href="/">&larr; Steven's Home Page</a></p>
+
+<h1>{{ page.title | escape }}</h1>
+{% if page.updated %}
+<p><small>updated {{ page.updated | date: "%-d %b %Y" }}</small></p>
+{% endif %}
+<hr>
+
+{{ content }}
+
+<hr>
+
+<address>
+<a href="/">Steven's Home Page</a>
+</address>
+
+</body>
+</html>

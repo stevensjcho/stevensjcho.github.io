@@ -16,7 +16,15 @@ Plain 90s-style HTML pages, built from Markdown by GitHub Pages (Jekyll) on ever
 
 This also works from the github.com editor: Add file > Create new file.
 
+## Edit a page
+
+`now.md`, `til.md`, `cheatsheets.md`, `bookmarks.md`, `books.md`, `films.md` and `places.md` are single pages in Markdown. Edit the file, commit and push. Each has a comment at the top showing the line format.
+
+To add another page, copy one of them, change `title` and `permalink`, and add a link to it in `index.html`.
+
 ## Files
+
+- `_layouts/page.html`: the HTML skeleton around those pages.
 
 - `_layouts/note.html`: the HTML skeleton around every note.
 - `index.html`: the home page; the notes list is generated.
