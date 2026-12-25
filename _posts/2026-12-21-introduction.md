@@ -1,18 +1,12 @@
 ---
-title: "imposter syndrome"
+title: "introduction"
 ---
 
-## imposter syndrome
-the term imposter syndrome was always interesting to me. in one sense it gave me the feeling that i was far behind my peers. 
-although i know that it means that i at least have the ability to understand the areas where i need to work on, it still eats at me.
-sometimes i think that the insecurity was always the driving force for me. i was so afraid to be seen as incompetent and was fearful that i would eventually get 'found out'. well fortunately no ones found out yet (maybe you'll be the first one).
+## how this website came into fruition
+i am terrible at conveying my thoughts into speaking words or paper.
+i've almost never written a diary or jotted my thoughts down anywhere.
+naturally i am starting to realise that i've forgotten more than i know now. 
+so at the ripe young age of 32, i'm going to start writing down everything from personal journal entries to tech documentation on this shitty website.
+its more of a personal journal more than anything by for myself, but if you've come across this page, hi nice to meet you.
+if i become famouse one day, this is where everything started.
 
-once ai came into the picture, this feeling has started to grow again inside me.
-in a way i almost feel guilty for using llms, while accepting other people's work as their own.
-the feeling gets worse since i use llms anyways because it makes my work 50 times faster. its almost a negative feedback loop.
-
-## the antidote
-i do think that the antidote is learning and understanding where im currently at, whether that is in terms of ai agentic coding or mental health.
-one thing i know that will enlighten me on my current path is writing things down, hence why im writing here.
-its not easy though, im still in the process of learning to accept what i put out as acceptable.
-even still, ill keep putting things out.
