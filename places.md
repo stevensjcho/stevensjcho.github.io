@@ -11,6 +11,8 @@ permalink: /places.html
 united kingdom
 - england
 - wales
+
+ireland
 - ireland
 
 canada

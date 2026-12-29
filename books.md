@@ -21,8 +21,12 @@ i mostly like to read novels. i used to like and read a bunch of business books.
 - sun and steel - yukio mishima
 - flatline constructs: gothic materialism & cybernetic theory-fiction - mark fisher
 
+## reading
+
+- the count of monte cristo - alexandre dumas
+
 ## want to read
 
 - blood meridian - cormac mccarthy
-- the count of monte cristo - alexandre dumas
-- anna karenina - fyodor dostoyevsky
+- anna karenina - leo tolstoy
+- in search of lost time - marcel proust
